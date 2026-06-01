@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# ML Artifacts
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# Logs
+*.log
+
+# Temporary Files
+temp/
+tmp/
+
+# Kaggle / Competition Outputs
+*.zip
+
+# Dataset folders (optional)
+dataset/train.csv
+dataset/test.csv
+dataset/sample_submission.csv
